@@ -1,0 +1,4 @@
+Hi,
+This is the records file
+Bye
+This is good
